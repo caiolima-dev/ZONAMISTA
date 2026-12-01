@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Produtos | Zona Mista</title> 
+    <link rel="stylesheet" href="css/style.css"> 
+    <script src="js/script.js" defer></script> 
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="logo" src="imagens/logo-zona-mista.jpg" alt="Logo Zona Mista"></a>
+        <p>AQUI SE VESTE HISTÓRIA</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">Carrinho</a>
+        <a href="equipe.html">A marca</a>
+    </nav>
+
+    <main>
+   
+        <section class="cabecalho-pagina">
+            <p class="chamada">NOSSA COLEÇÃO</p>
+            <h1>Camisas e produtos</h1>
+            <p>Uma seleção de produtos para quem vive o esporte o tempo todo.</p>
+        </section>
+
+        <div class="filtros">
+            <button type="button" class="filtro ativo" data-filtro="todos">Todos</button>
+            <button type="button" class="filtro" data-filtro="camisas">Camisas</button>
+            <button type="button" class="filtro" data-filtro="acessorios">Acessórios</button>
+        </div>
+
+        <div class="grade">
+            <div class="card" data-nome="Camisa de futebol" data-preco="180" data-categoria="camisas">
+                <div class="produto-foto"><img class="logo" src="imagens/camisa_time.jfif" alt="Camisa de futebol"></div>
+                <h3>Camisa de futebol</h3>
+                <p>Modelo atual — diversos clubes.</p>
+                <strong>R$ 180,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+            <div class="card" data-nome="Camisa retrô" data-preco="220" data-categoria="camisas">
+                <div class="produto-foto"><img class="logo" src="imagens/retro.jfif" alt="Camisa retrô"></div>
+                <h3>Camisa retrô</h3>
+                <p>Inspirada em temporadas clássicas.</p>
+                <strong>R$ 220,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+            <div class="card" data-nome="Camisa casual" data-preco="150" data-categoria="camisas">
+                <div class="produto-foto"><img class="logo" src="imagens/casual.jfif" alt="Camisa casual"></div>
+                <h3>Camisa casual</h3>
+                <p>Estilo futebol para usar no dia a dia.</p>
+                <strong>R$ 150,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+            <div class="card" data-nome="Cachecol" data-preco="65" data-categoria="acessorios">
+                <div class="produto-foto"><img class="logo" src="imagens/cachecol.avif" alt="Cachecol"></div>
+                <h3>Cachecol</h3>
+                <p>Acessório para completar a coleção.</p>
+                <strong>R$ 65,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+            <div class="card" data-nome="Boné" data-preco="75" data-categoria="acessorios">
+                <div class="produto-foto"><img class="logo" src="imagens/bone.avif" alt="Boné"></div>
+                <h3>Boné</h3>
+                <p>Uma opção casual para torcer.</p>
+                <strong>R$ 75,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+            <div class="card" data-nome="Bolsa esportiva" data-preco="95" data-categoria="acessorios">
+                <div class="produto-foto"><img class="logo" src="imagens/bag.jfif" alt="Bolsa esportiva"></div>
+                <h3>Bolsa esportiva</h3>
+                <p>Praticidade para levar seus itens.</p>
+                <strong>R$ 95,00</strong>
+                <button type="button" class="botao add-carrinho">ADICIONAR AO CARRINHO</button>
+            </div>
+        </div>
+
+        <section class="faixa">
+            <h2>Escolheu seu produto?</h2>
+            <p>Faça uma simulação do pedido no carrinho.</p>
+            <a class="botao botao-claro" href="carrinho.html">IR PARA O CARRINHO</a>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>ZONA MISTA</strong> — AQUI SE VESTE HISTÓRIA</p>
+        <p>Instagram: @zonamista.store</p>
+        <p>Projeto desenvolvimento por Caio Lima, Daniel Vitor, Henrique Carvalho, Ruan MIguel e Vinicius Braga.</p>
+    </footer>
+</body>
+</html>

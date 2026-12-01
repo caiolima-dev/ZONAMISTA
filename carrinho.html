@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Carrinho | Zona Mista</title> 
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script> 
+</head>
+<body>
+
+    <header>
+        <a href="index.html"><img class="logo" src="imagens/logo-zona-mista.jpg" alt="Logo Zona Mista"></a>
+        <p>AQUI SE VESTE HISTÓRIA</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">Carrinho</a>
+        <a href="equipe.html">A marca</a>
+    </nav>
+
+    <main>
+        <section class="cabecalho-pagina">
+            <p class="chamada">SEU PEDIDO</p>
+            <h1>Carrinho de compras</h1>
+            <p>Veja os produtos adicionados ou faça uma simulação rápida.</p>
+        </section>
+
+        <section class="caixa-carrinho">
+            <h2>Seus itens</h2>
+            <div id="lista-carrinho"></div>
+            <div class="resultado">
+                <p>Total do pedido:</p>
+                <h2 id="total-carrinho">R$ 0,00</h2>
+            </div>
+            <button type="button" class="botao" id="finalizar-carrinho">FINALIZAR PEDIDO</button>
+            <button type="button" class="botao" id="limpar-carrinho" style="background:#777">ESVAZIAR</button>
+            <p class="observacao">Carrinho demonstrativo: nenhum pagamento é realizado.</p>
+        </section>
+
+        <section class="caixa-carrinho">
+            <h2>Simulador rápido</h2>
+            <label for="produto">Produto:</label>
+            <select id="produto" onchange="calcularTotal()">
+                <option value="180">Camisa de futebol — R$ 180,00</option>
+                <option value="220">Camisa retrô — R$ 220,00</option>
+                <option value="150">Camisa casual — R$ 150,00</option>
+                <option value="65">Cachecol — R$ 65,00</option>
+                <option value="75">Boné — R$ 75,00</option>
+                <option value="95">Bolsa esportiva — R$ 95,00</option>
+            </select>
+
+            <label>Quantidade:</label>
+            <div class="controle-quantidade">
+                <button type="button" onclick="menos()">-</button>
+                <span id="quantidade">1</span>
+                <button type="button" onclick="mais()">+</button>
+            </div>
+
+            <div class="resultado">
+                <p>Valor total:</p>
+                <h2 id="total">R$ 180,00</h2>
+            </div>
+        </section>
+
+        <p class="voltar"><a href="produtos.html">← Voltar para os produtos</a></p>
+    </main>
+
+    <footer>
+        <p><strong>ZONA MISTA</strong> — AQUI SE VESTE HISTÓRIA</p>
+        <p>Instagram: @zonamista.store</p>
+        <p>Projeto desenvolvimento por Caio Lima, Daniel Vitor, Henrique Carvalho, Ruan Miguel e Vinicius Braga.</p>
+    </footer>
+</body>
+</html>
